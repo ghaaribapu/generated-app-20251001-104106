@@ -2,7 +2,7 @@
 
 A comprehensive, high-performance clinic and pharmacy management system for seamless patient queuing, consultation, billing, and inventory management.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ghaaribapu/generated-app-20251001-104106)
 
 EternaCare Pro is a modern, high-performance clinic and pharmacy management system designed for seamless patient queuing, consultation, billing, and inventory management. Built on a serverless architecture using Cloudflare Workers and React, it provides a fast, single-page application experience. The system features distinct, role-based workflows for front desk staff and doctors. The Front Desk Console manages patient registration, a dynamic live queue, pharmacy dispensing, and billing with real-time inventory checks. The Doctor's Console offers a streamlined interface for managing consultations, accessing patient history, and prescribing medication.
 
@@ -81,7 +81,7 @@ This project is designed for easy deployment to Cloudflare.
 
 You can deploy this application to your Cloudflare account with a single click.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ghaaribapu/generated-app-20251001-104106)
 
 ### Manual Deployment via CLI
 
